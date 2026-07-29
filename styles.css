@@ -1,0 +1,191 @@
+/* Quitar márgenes por defecto */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background-color: #c40000;
+  color: white;
+  padding: 15px;
+  overflow: hidden;
+}
+
+.logo {
+  float: left;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.menu {
+  float: right;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+  padding: 40px;
+  background-color: white;
+}
+
+.hero-content {
+  overflow: hidden;
+}
+
+.hero-texto {
+  width: 55%;
+  float: left;
+}
+
+.hero-imagen {
+  width: 40%;
+  float: right;
+  text-align: center;
+}
+
+.hero-imagen img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  color: #c40000;
+  font-size: 40px;
+}
+
+.hero p {
+  text-align: justify;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+
+/* ================= botones ================= */
+
+.hero-botones {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: white;
+  background-color: #c40000;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+
+/* ================= secciones de las cartas ================= */
+
+.pagina {
+  width: 90%;
+  margin: auto;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.titulo-seccion {
+  text-align: center;
+  color: #c40000;
+  font-size: 35px;
+}
+
+.intro-seccion {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+
+/* ================= cartas para mostrar información ================= */
+
+.card {
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 2px 2px 10px rgb(210, 210, 210);
+}
+
+
+/* cartas horizontales */
+
+.card-horizontal {
+  overflow: hidden;
+}
+
+.contenido {
+  width: 65%;
+  float: left;
+}
+
+.img-placeholder-side {
+  width: 30%;
+  float: right;
+  text-align: center;
+}
+
+.img-placeholder-side img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+/* Card simple */
+
+.img-placeholder {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.img-placeholder img {
+  width: 70%;
+  border-radius: 10px;
+}
+
+
+/* ================= TEXTOS ================= */
+
+.card h2 {
+  color: #c40000;
+}
+
+.card p {
+  text-align: justify;
+  line-height: 25px;
+}
+
+.card ul {
+  line-height: 28px;
+}
+
+
+/* ================= FOOTER ESPACIO ================= */
+
+.page {
+  padding-bottom: 30px;
+}
